@@ -11,6 +11,7 @@
         <th scope="col">Name</th>
         <th scope="col">Description</th>
         <th scope="col">Price</th>
+        <th scope="col">Qr Code Link</th>
         <th scope="col">Action</th>
     </tr>
   </thead>
